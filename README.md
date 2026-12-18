@@ -3,7 +3,7 @@
 Full-stack Online Bookstore application containerized with Docker, deployed on Kubernetes, and monitored with Prometheus, cAdvisor, `kube-state-metrics`, and Grafana.
 
 > **Student Details (Update before PR submission)**
-> - **Name:** `<YOUR_NAME>`
+> - **Name:** `Nikhil Kumar Singh`
 > - **University Roll Number:** `<YOUR_ROLL_NUMBER>`
 > - **Forked Repository URL:** `https://github.com/Nikhil030306/SSED-ESE-Set-A`
 > - **Pull Request URL:** `<PR_URL>`
