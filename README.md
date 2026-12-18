@@ -4,7 +4,7 @@ Full-stack Online Bookstore application containerized with Docker, deployed on K
 
 > **Student Details (Update before PR submission)**
 > - **Name:** `Nikhil Kumar Singh`
-> - **University Roll Number:** `<YOUR_ROLL_NUMBER>`
+> - **University Roll Number:** `2400291520160`
 > - **Forked Repository URL:** `https://github.com/Nikhil030306/SSED-ESE-Set-A`
 > - **Pull Request URL:** `<PR_URL>`
 
